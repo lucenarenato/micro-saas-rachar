@@ -4,3 +4,12 @@ dist/
 web-build/
 .env
 *.local
+app-rachar/node_modules/
+app-rachar/.expo/
+app-rachar/dist/
+app-rachar/web-build/
+app-rachar/.env
+app-rachar/*.local
+backend/node_modules/
+backend/.env
+backend/*.local
